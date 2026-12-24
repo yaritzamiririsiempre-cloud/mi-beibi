@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♡ Yaritza mi chica favorita ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Fondo de estrellas y brillitos -->
+    <div class="stars-bg" id="starsBg"></div>
+    <div class="sparkles-bg" id="sparklesBg"></div>
+    
+    <!-- Unicornios cayendo -->
+    <div class="unicorns-container" id="unicornsContainer"></div>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-unicorn">🦄</div>
+            <h1 class="main-title">Yaritza</h1>
+            <h2 class="main-subtitle">mi chica favorita</h2>
+            <p class="header-date">Para ti, con todo mi amor ♡</p>
+            <div class="header-sparkles">✦ ✧ ✦ ✧ ✦</div>
+        </header>
+
+        <section class="assistant-showcase" aria-label="Asistente y fotos favoritas">
+            <figure class="profile-photo-card">
+                <figcaption>🎤 Rauw Alejandro</figcaption>
+                <label class="photo-slot">
+                    <input type="file" accept="image/*" data-photo-key="rauw-photo" data-photo-input aria-label="Elegir una foto de Rauw Alejandro">
+                    <img data-photo-preview alt="Foto de Rauw Alejandro" hidden>
+                    <span class="photo-placeholder"><span aria-hidden="true">📷</span><strong>Foto del cantante</strong><small data-photo-status aria-live="polite">Toca, pega o arrastra</small></span>
+                </label>
+            </figure>
+
+            <section class="assistant-card" aria-labelledby="assistantTitle">
+                <div class="assistant-heading">
+                    <span class="assistant-icon" aria-hidden="true">💬</span>
+                    <div>
+                        <h2 id="assistantTitle">Pregúntame sobre Yaritza</h2>
+                        <p>Pregúntame sobre sus gustos, pasatiempos y talentos.</p>
+                    </div>
+                </div>
+                <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions">
+                    <p class="chat-message assistant-message">¡Hola! Pregúntame qué le gusta, qué música escucha o qué quiere estudiar. ♡</p>
+                </div>
+                <div class="suggestion-list" aria-label="Preguntas sugeridas">
+                    <button class="suggestion-chip" type="button">¿Cuál es su comida favorita?</button>
+                    <button class="suggestion-chip" type="button">¿Qué le gusta hacer?</button>
+                    <button class="suggestion-chip" type="button">¿Qué quiere estudiar?</button>
+                </div>
+                <form class="chat-form" id="chatForm">
+                    <label class="sr-only" for="chatInput">Escribe una pregunta sobre Yaritza</label>
+                    <input id="chatInput" name="question" type="text" maxlength="240" placeholder="Escribe una pregunta..." autocomplete="off" required>
+                    <button type="submit">Preguntar <span aria-hidden="true">→</span></button>
+                </form>
+                <p class="assistant-note">Responde con la información incluida en esta página; no envía mensajes a internet.</p>
+            </section>
+
+            <figure class="profile-photo-card">
+                <figcaption>♡ Yaritza ♡</figcaption>
+                <label class="photo-slot">
+                    <input type="file" accept="image/*" data-photo-key="yaritza-photo" data-photo-input aria-label="Elegir una foto de Yaritza">
+                    <img data-photo-preview alt="Foto de Yaritza" hidden>
+                    <span class="photo-placeholder"><span aria-hidden="true">📷</span><strong>Foto de Yaritza</strong><small data-photo-status aria-live="polite">Toca, pega o arrastra</small></span>
+                </label>
+            </figure>
+        </section>
+
+        <!-- GRID DE CARPETAS -->
+        <div class="folders-grid" id="foldersGrid">
+
+            <!-- CARPETA 1 -->
+            <div class="folder-card" data-folder="carta-amor" style="--folder-color: #ff9ec7; --folder-color2: #ffb6d9;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">♡</span>
+                    <span class="deco deco-2">✦</span>
+                    <span class="deco deco-3">♡</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">💌</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Carta de amor</h3>
+                <p class="folder-desc">La forma en la que mis ojos te ven...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 2 -->
+            <div class="folder-card" data-folder="historia" style="--folder-color: #c3a6ff; --folder-color2: #d4bfff;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">📖</span>
+                    <span class="deco deco-2">✧</span>
+                    <span class="deco deco-3">♡</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">📖</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Nuestra historia</h3>
+                <p class="folder-desc">Desde el campamento hasta hoy...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 3 -->
+            <div class="folder-card" data-folder="cantares" style="--folder-color: #f48fb1; --folder-color2: #f8bbd0;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">🌹</span>
+                    <span class="deco deco-2">✦</span>
+                    <span class="deco deco-3">🌹</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">🌹</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Cantares para ti</h3>
+                <p class="folder-desc">Versículos que me recuerdan a ti...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 4 -->
+            <div class="folder-card" data-folder="cualidades" style="--folder-color: #ba68c8; --folder-color2: #ce93d8;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">✨</span>
+                    <span class="deco deco-2">♡</span>
+                    <span class="deco deco-3">✨</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">✨</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Lo que amo de ti</h3>
+                <p class="folder-desc">Tus cualidades que me enamoran...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 5 -->
+            <div class="folder-card" data-folder="personalidad" style="--folder-color: #ff7eb3; --folder-color2: #ff9ec7;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">🎭</span>
+                    <span class="deco deco-2">😄</span>
+                    <span class="deco deco-3">💫</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">🎭</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Tu personalidad</h3>
+                <p class="folder-desc">Lo divertida y única que eres...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 6 -->
+            <div class="folder-card" data-folder="derecho" style="--folder-color: #90caf9; --folder-color2: #bbdefb;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">⚖️</span>
+                    <span class="deco deco-2">✦</span>
+                    <span class="deco deco-3">📚</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">⚖️</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Tu futuro en Derecho</h3>
+                <p class="folder-desc">Vas a lograrlo, Yaritza...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 7 -->
+            <div class="folder-card" data-folder="gustos" style="--folder-color: #f8bbd0; --folder-color2: #fce4ec;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">🦄</span>
+                    <span class="deco deco-2">🌸</span>
+                    <span class="deco deco-3">⭐</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">🦄</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Tus gustos</h3>
+                <p class="folder-desc">Ponis, música, colores y más...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="talentos" style="--folder-color: #b39ddb; --folder-color2: #d1c4e9;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">🎨</span><span class="deco deco-2">✦</span><span class="deco deco-3">💃</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🎨</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Talentos y creatividad</h3>
+                <p class="folder-desc">Baile, postres y manualidades...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="suenos" style="--folder-color: #90caf9; --folder-color2: #bbdefb;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">⚖️</span><span class="deco deco-2">⭐</span><span class="deco deco-3">📚</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🌟</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Sueños y metas</h3>
+                <p class="folder-desc">Lo que le gustaría alcanzar...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="cocina" style="--folder-color: #ffcc80; --folder-color2: #ffe0b2;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">🍰</span><span class="deco deco-2">✧</span><span class="deco deco-3">🍤</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🧁</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Cocina y antojitos</h3>
+                <p class="folder-desc">Postres y recetas dulces...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="videojuegos" style="--folder-color: #80cbc4; --folder-color2: #b2dfdb;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">🎮</span><span class="deco deco-2">✦</span><span class="deco deco-3">👾</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🎮</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Juegos y diversión</h3>
+                <p class="folder-desc">Roblox, Free Fire y más...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="flores" style="--folder-color: #f48fb1; --folder-color2: #f8bbd0;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">🌷</span><span class="deco deco-2">🌹</span><span class="deco deco-3">🌸</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🌷</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Flores y detalles</h3>
+                <p class="folder-desc">Pequeñas cosas que la hacen feliz...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="ninos" style="--folder-color: #a5d6a7; --folder-color2: #c8e6c9;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">🧸</span><span class="deco deco-2">♡</span><span class="deco deco-3">🎈</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🧸</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Su cariño por los niños</h3>
+                <p class="folder-desc">Jugar, cuidar y compartir sonrisas...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="fe" style="--folder-color: #ce93d8; --folder-color2: #e1bee7;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">🙏</span><span class="deco deco-2">✝️</span><span class="deco deco-3">♡</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">🙏</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Tu fe y lo que deseo</h3>
+                <p class="folder-desc">Dios, respeto y cariño sincero...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <div class="folder-card" data-folder="recuerdos" style="--folder-color: #f8bbd0; --folder-color2: #fce4ec;">
+                <div class="folder-bg-decoration"><span class="deco deco-1">📸</span><span class="deco deco-2">♡</span><span class="deco deco-3">✨</span></div>
+                <div class="folder-icon-wrap"><div class="folder-icon">📷</div><div class="icon-glow"></div></div>
+                <h3 class="folder-title">Nuestros recuerdos</h3>
+                <p class="folder-desc">Fotos juntos y momentos tuyos...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+            <!-- CARPETA 8 -->
+            <div class="folder-card" data-folder="te-amo" style="--folder-color: #e91e63; --folder-color2: #f48fb1;">
+                <div class="folder-bg-decoration">
+                    <span class="deco deco-1">💕</span>
+                    <span class="deco deco-2">♡</span>
+                    <span class="deco deco-3">💕</span>
+                </div>
+                <div class="folder-icon-wrap">
+                    <div class="folder-icon">💕</div>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3 class="folder-title">Te amo</h3>
+                <p class="folder-desc">3 millones de veces y más...</p>
+                <button class="open-btn">Abrir carpeta →</button>
+            </div>
+
+        </div>
+
+        <!-- CONTENIDO EXPANDIDO (se muestra al abrir carpeta) -->
+        <div class="expanded-content" id="expandedContent">
+            <button class="back-btn" id="backBtn">← Volver</button>
+            <div class="expanded-inner" id="expandedInner"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-sparkles">✦ ✧ ✦</div>
+            <p>Hecho con ♡ para Yaritza</p>
+            <div class="footer-sparkles">✦ ✧ ✦</div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
